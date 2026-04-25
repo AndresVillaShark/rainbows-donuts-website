@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rainbow's Donuts - Las Vegas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #ff69b4, #ff6b6b, #ffa500, #ffd93d, #6c5ce7, #a29bfe);
+            background-size: 400% 400%;
+            animation: gradient 8s ease infinite;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .hero h1 {
+            font-size: 4em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .hero p {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #ff69b4;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: transform 0.3s;
+        }
+        
+        .cta-button:hover {
+            transform: scale(1.1);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        .section {
+            margin-bottom: 60px;
+        }
+        
+        .section h2 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #a29bfe;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .info-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .info-card h3 {
+            color: #ff69b4;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+        
+        .info-card p {
+            font-size: 1.2em;
+        }
+        
+        .menu-preview {
+            background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+            padding: 60px 20px;
+            border-radius: 20px;
+            margin-top: 40px;
+        }
+        
+        .menu-preview h3 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 30px;
+            color: #d63031;
+        }
+        
+        .menu-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .menu-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .menu-item h4 {
+            color: #e84393;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        footer p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5em;
+            }
+            .hero p {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>🌈 Rainbow's Donuts 🌈</h1>
+        <p>A Kaleidoscope of Flavors in Las Vegas</p>
+        <a href="#location" class="cta-button">Visit Us Today!</a>
+    </div>
+    
+    <div class="container">
+        <div class="section" id="location">
+            <h2>Find Us</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>📍 Address</h3>
+                    <p>1725 N Nellis Blvd, Ste E<br>Las Vegas, NV 89115</p>
+                </div>
+                <div class="info-card">
+                    <h3>🕐 Hours</h3>
+                    <p>Monday - Sunday<br>5:00 AM - 9:00 PM</p>
+                </div>
+                <div class="info-card">
+                    <h3>⭐ About</h3>
+                    <p>A popular donut shop known for colorful and creative donut creations</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="menu-preview">
+                <h3>🍩 Our Treats</h3>
+                <p style="text-align: center; font-size: 1.2em; margin-bottom: 30px;">
+                    From classic raised glazes to inventive flavors, our offerings are an explosion of taste and creativity.
+                </p>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h4>Classic Glazed</h4>
+                        <p>Traditional favorites made fresh daily</p>
+                    </div>
+                    <div class="menu-item">
+                        <h4>Maple Bacon Bars</h4>
+                        <p>Sweet meets savory in perfect harmony</p>
+                    </div>
+                    <div class="menu-item">
+                        <h4>Filled Varieties</h4>
+                        <p>Mouthwatering array of flavors</p>
+                    </div>
+                    <div class="menu-item">
+                        <h4>Rainbow Specialties</h4>
+                        <p>Colorful creations for every palate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>🌟 Customer Favorites</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>⭐ 35+ Reviews</h3>
+                    <p>Loved by the Las Vegas community</p>
+                </div>
+                <div class="info-card">
+                    <h3>📸 54+ Photos</h3>
+                    <p>See our colorful creations</p>
+                </div>
+                <div class="info-card">
+                    <h3>💚 Eco-Friendly</h3>
+                    <p>Available on Too Good To Go - $6.99 surprise bags</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>🌈 Rainbow's Donuts - Las Vegas, NV</p>
+        <p>1725 N Nellis Blvd, Ste E, Las Vegas, NV 89115</p>
+        <p>Open Daily: 5:00 AM - 9:00 PM</p>
+        <p style="margin-top: 20px; font-size: 1em;">Crafting delightful treats since day one ✨</p>
+    </footer>
+</body>
+</html>
